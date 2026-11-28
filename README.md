@@ -1,5 +1,7 @@
 # Developer Workarounds
 
-Workarounds, pruebas y utilidades de desarrollo.
+Pruebas rápidas, demos y arreglos chicos que voy guardando mientras programo o pruebo entornos.
 
-- [java-one-way-hash-demo](./java-one-way-hash-demo/) — Demo de SHA-256 en Java con verificación.
+## Índice
+
+- [java-one-way-hash-demo](./java-one-way-hash-demo/) — Demo de hash SHA-256 en Java 17 con verificación en Python.
